@@ -1,0 +1,8 @@
+{
+  "name": "Arriving at School in the Morning",
+  "description": "An interactive classroom experience featuring a warm Teacher and an enthusiastic Student, powered by Gemini Live API and TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
